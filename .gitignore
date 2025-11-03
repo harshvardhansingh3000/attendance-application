@@ -1,0 +1,80 @@
+# =========================================
+# Flutter / Dart
+# =========================================
+**/doc/api/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+build/
+ios/Flutter/Flutter.framework/
+ios/Flutter/Flutter.podspec
+ios/ServiceDefinitions.json
+ios/Runner/GeneratedPluginRegistrant.*
+android/.gradle/
+android/app/build/
+android/local.properties
+*.lock
+pubspec.lock
+coverage/
+!.vscode/
+.idea/
+*.iml
+.DS_Store
+.macos/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.log
+
+# =========================================
+# Node.js
+# =========================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+.env
+.env.*
+dist/
+build/
+logs/
+*.log
+coverage/
+tmp/
+temp/
+.pnpm-store/
+.cache/
+.next/
+.out/
+# Prisma
+prisma/dev.db
+prisma/dev.db-journal
+
+# =========================================
+# IDE / System files
+# =========================================
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*.bak
+*.tmp
+.DS_Store
+Thumbs.db
+
+# =========================================
+# OS Specific
+# =========================================
+# macOS
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+# Windows
+ehthumbs.db
+Desktop.ini
